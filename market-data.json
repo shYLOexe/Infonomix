@@ -1,116 +1,116 @@
 {
-  "updatedAt": "2026-12-02T07:17:20.188793+00:00",
+  "updatedAt": "2026-12-03T09:19:53.013576+00:00",
   "source": "Yahoo Finance chart feed",
   "instruments": {
     "nifty": {
       "symbol": "^NSEI",
-      "price": 25627.0,
-      "previousClose": 25893.25,
-      "changePct": -1.0282602608788005,
+      "price": 25582.2,
+      "previousClose": 25893.2,
+      "changePct": -1.201087544220104,
       "currency": "INR",
       "exchange": "NSI",
       "marketState": null,
-      "asOf": 1796195839
+      "asOf": 1796289592
     },
     "sensex": {
       "symbol": "^BSESN",
-      "price": 83283.6,
-      "previousClose": 84483.08,
-      "changePct": -1.4197872520746118,
+      "price": 83408.34,
+      "previousClose": 84483.1,
+      "changePct": -1.272159757395277,
       "currency": "INR",
       "exchange": "BSE",
       "marketState": null,
-      "asOf": 1796194938
+      "asOf": 1796288691
     },
     "sp500": {
       "symbol": "^GSPC",
-      "price": 7404.2,
-      "previousClose": 7344.73,
-      "changePct": 0.8096962039448728,
+      "price": 7401.26,
+      "previousClose": 7404.2,
+      "changePct": -0.039707193214656544,
       "currency": "USD",
       "exchange": "SNP",
       "marketState": null,
-      "asOf": 1796161835
+      "asOf": 1796246985
     },
     "nasdaq": {
       "symbol": "^IXIC",
-      "price": 24800.047,
-      "previousClose": 24479.207,
-      "changePct": 1.31066337238784,
+      "price": 24689.012,
+      "previousClose": 24800.047,
+      "changePct": -0.44772092569018057,
       "currency": "USD",
       "exchange": "NIM",
       "marketState": null,
-      "asOf": 1796163359
+      "asOf": 1796249759
     },
     "dow": {
       "symbol": "^DJI",
-      "price": 50935.33,
-      "previousClose": 50823.7,
-      "changePct": 0.21964162388807715,
+      "price": 51257.32,
+      "previousClose": 50935.3,
+      "changePct": 0.6322138084982258,
       "currency": "USD",
       "exchange": "DJI",
       "marketState": null,
-      "asOf": 1796161831
+      "asOf": 1796247011
     },
     "ftse": {
       "symbol": "^FTSE",
-      "price": 10785.39,
-      "previousClose": 10695.2,
-      "changePct": 0.843275488069402,
+      "price": 10957.89,
+      "previousClose": 10924.1,
+      "changePct": 0.30931609926675013,
       "currency": "GBP",
       "exchange": "FGI",
       "marketState": null,
-      "asOf": 1796142930
+      "asOf": 1796288693
     },
     "nikkei": {
       "symbol": "^N225",
-      "price": 60632.73,
-      "previousClose": 60355.85,
-      "changePct": 0.4587459210664826,
+      "price": 61609.9,
+      "previousClose": 60632.73,
+      "changePct": 1.6116213140988342,
       "currency": "JPY",
       "exchange": "OSA",
       "marketState": null,
-      "asOf": 1796193903
+      "asOf": 1796280303
     },
     "usdinr": {
       "symbol": "USDINR=X",
-      "price": 93.0225,
-      "previousClose": 92.49,
-      "changePct": 0.5757379176127138,
+      "price": 93.095,
+      "previousClose": 92.97,
+      "changePct": 0.13445197375497472,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1796195839
+      "asOf": 1796289581
     },
     "eurinr": {
       "symbol": "EURINR=X",
-      "price": 101.1155,
-      "previousClose": 100.4501,
-      "changePct": 0.6624184545361239,
+      "price": 100.7048,
+      "previousClose": 100.7821,
+      "changePct": -0.07670012829658633,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1796195839
+      "asOf": 1796289582
     },
     "gbpinr": {
       "symbol": "GBPINR=X",
-      "price": 121.1432,
-      "previousClose": 120.38,
-      "changePct": 0.6339923575344723,
+      "price": 120.6544,
+      "previousClose": 120.9597,
+      "changePct": -0.25239811275987173,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1796195839
+      "asOf": 1796289593
     },
     "jpyinr": {
       "symbol": "JPYINR=X",
-      "price": 0.5784,
-      "previousClose": 0.5751,
-      "changePct": 0.5738132498696019,
+      "price": 0.5789,
+      "previousClose": 0.578,
+      "changePct": 0.15570934256055569,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1796195791
+      "asOf": 1796289393
     }
   }
 }
