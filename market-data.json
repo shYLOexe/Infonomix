@@ -1,116 +1,116 @@
 {
-  "updatedAt": "2026-12-16T04:59:09.912567+00:00",
+  "updatedAt": "2026-12-16T15:54:25.350385+00:00",
   "source": "Yahoo Finance chart feed",
   "instruments": {
     "nifty": {
       "symbol": "^NSEI",
-      "price": 25796.05,
+      "price": 25666.7,
       "previousClose": 25900.6,
-      "changePct": -0.4036586025034141,
+      "changePct": -0.903067882597306,
       "currency": "INR",
       "exchange": "NSI",
       "marketState": null,
-      "asOf": 1797397149
+      "asOf": 1797415864
     },
     "sensex": {
       "symbol": "^BSESN",
-      "price": 83856.65,
+      "price": 83528.36,
       "previousClose": 84459.91,
-      "changePct": -0.7142560298726452,
+      "changePct": -1.1029493164271698,
       "currency": "INR",
       "exchange": "BSE",
       "marketState": null,
-      "asOf": 1797396249
+      "asOf": 1797415939
     },
     "sp500": {
       "symbol": "^GSPC",
-      "price": 6893.46,
-      "previousClose": 6984.58,
-      "changePct": -1.3045881069441525,
+      "price": 6915.9,
+      "previousClose": 6893.46,
+      "changePct": 0.3255259332758818,
       "currency": "USD",
       "exchange": "SNP",
       "marketState": null,
-      "asOf": 1797370499
+      "asOf": 1797436461
     },
     "nasdaq": {
       "symbol": "^IXIC",
-      "price": 23106.428,
-      "previousClose": 23308.75,
-      "changePct": -0.8680087949804263,
+      "price": 23227.764,
+      "previousClose": 23106.428,
+      "changePct": 0.5251179455344605,
       "currency": "USD",
       "exchange": "NIM",
       "marketState": null,
-      "asOf": 1797372959
+      "asOf": 1797436460
     },
     "dow": {
       "symbol": "^DJI",
-      "price": 47713.51,
-      "previousClose": 48499.55,
-      "changePct": -1.6207160684996065,
+      "price": 47679.9,
+      "previousClose": 47713.51,
+      "changePct": -0.07044126495829081,
       "currency": "USD",
       "exchange": "DJI",
       "marketState": null,
-      "asOf": 1797370506
+      "asOf": 1797436465
     },
     "ftse": {
       "symbol": "^FTSE",
-      "price": 10604.86,
-      "previousClose": 10757.71,
-      "changePct": -1.4208414244295353,
+      "price": 10505.45,
+      "previousClose": 10604.86,
+      "changePct": -0.9374003994395008,
       "currency": "GBP",
       "exchange": "FGI",
       "marketState": null,
-      "asOf": 1797352530
+      "asOf": 1797435564
     },
     "nikkei": {
       "symbol": "^N225",
-      "price": 58098.56,
+      "price": 58033.11,
       "previousClose": 58198.21,
-      "changePct": -0.17122519747600737,
+      "changePct": -0.28368570098633367,
       "currency": "JPY",
       "exchange": "OSA",
       "marketState": null,
-      "asOf": 1797396245
+      "asOf": 1797403503
     },
     "usdinr": {
       "symbol": "USDINR=X",
-      "price": 92.0575,
+      "price": 92.08,
       "previousClose": 91.98,
-      "changePct": 0.08425744727114652,
+      "changePct": 0.1087192868014724,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1797397145
+      "asOf": 1797431605
     },
     "eurinr": {
       "symbol": "EURINR=X",
-      "price": 98.8882,
+      "price": 98.6077,
       "previousClose": 99.0206,
-      "changePct": -0.13370955134588566,
+      "changePct": -0.4169839407153739,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1797397148
+      "asOf": 1797433242
     },
     "gbpinr": {
       "symbol": "GBPINR=X",
-      "price": 117.9901,
+      "price": 117.6049,
       "previousClose": 118.1268,
-      "changePct": -0.11572310432518675,
+      "changePct": -0.441813373425846,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1797397149
+      "asOf": 1797433242
     },
     "jpyinr": {
       "symbol": "JPYINR=X",
-      "price": 0.5682,
+      "price": 0.5688,
       "previousClose": 0.5676,
-      "changePct": 0.10570824524313688,
+      "changePct": 0.21141649048625422,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1797396944
+      "asOf": 1797433242
     }
   }
 }
