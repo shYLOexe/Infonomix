@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-17T23:56:01.079433+00:00",
+  "updatedAt": "2026-12-18T04:58:34.431970+00:00",
   "source": "Yahoo Finance chart feed",
   "instruments": {
     "nifty": {
       "symbol": "^NSEI",
-      "price": 25660.25,
-      "previousClose": 25931.5,
-      "changePct": -1.0460251046025104,
+      "price": 25659.6,
+      "previousClose": 25660.25,
+      "changePct": -0.0025331008076751207,
       "currency": "INR",
       "exchange": "NSI",
       "marketState": null,
-      "asOf": 1797502267
+      "asOf": 1797569913
     },
     "sensex": {
       "symbol": "^BSESN",
-      "price": 83527.41,
-      "previousClose": 84602.5,
-      "changePct": -1.2707544103306598,
+      "price": 83451.91,
+      "previousClose": 83586.55,
+      "changePct": -0.16107854672791186,
       "currency": "INR",
       "exchange": "BSE",
       "marketState": null,
-      "asOf": 1797502340
+      "asOf": 1797569012
     },
     "sp500": {
       "symbol": "^GSPC",
@@ -30,7 +30,7 @@
       "currency": "USD",
       "exchange": "SNP",
       "marketState": null,
-      "asOf": 1797545094
+      "asOf": 1797541200
     },
     "nasdaq": {
       "symbol": "^IXIC",
@@ -45,8 +45,8 @@
     "dow": {
       "symbol": "^DJI",
       "price": 48973.79,
-      "previousClose": 47916.42,
-      "changePct": 2.2066965770815155,
+      "previousClose": 47916.4,
+      "changePct": 2.2067392375053205,
       "currency": "USD",
       "exchange": "DJI",
       "marketState": null,
@@ -55,8 +55,8 @@
     "ftse": {
       "symbol": "^FTSE",
       "price": 10596.25,
-      "previousClose": 10496.61,
-      "changePct": 0.9492588559544407,
+      "previousClose": 10496.6,
+      "changePct": 0.9493550292475623,
       "currency": "GBP",
       "exchange": "FGI",
       "marketState": null,
@@ -64,53 +64,53 @@
     },
     "nikkei": {
       "symbol": "^N225",
-      "price": 59765.96,
-      "previousClose": 58033.11,
-      "changePct": 2.985967838015227,
+      "price": 60470.8,
+      "previousClose": 59765.96,
+      "changePct": 1.1793335202847972,
       "currency": "JPY",
       "exchange": "OSA",
       "marketState": null,
-      "asOf": 1797489903
+      "asOf": 1797569010
     },
     "usdinr": {
       "symbol": "USDINR=X",
-      "price": 92.283,
-      "previousClose": 92.08,
-      "changePct": 0.22046046915725775,
+      "price": 92.2825,
+      "previousClose": 92.283,
+      "changePct": -0.0005418116012725935,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1797539114
+      "asOf": 1797569911
     },
     "eurinr": {
       "symbol": "EURINR=X",
-      "price": 99.0475,
-      "previousClose": 98.267,
-      "changePct": 0.794264605615317,
+      "price": 99.0191,
+      "previousClose": 99.0475,
+      "changePct": -0.028673111385956098,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1797540643
+      "asOf": 1797569911
     },
     "gbpinr": {
       "symbol": "GBPINR=X",
-      "price": 118.0727,
-      "previousClose": 117.4728,
-      "changePct": 0.5106714064872813,
+      "price": 118.048,
+      "previousClose": 118.0727,
+      "changePct": -0.020919314964420843,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1797540643
+      "asOf": 1797569913
     },
     "jpyinr": {
       "symbol": "JPYINR=X",
-      "price": 0.5714,
-      "previousClose": 0.5677,
-      "changePct": 0.6517526862779702,
+      "price": 0.5728,
+      "previousClose": 0.5714,
+      "changePct": 0.24501225061252305,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1797540643
+      "asOf": 1797569743
     }
   }
 }
