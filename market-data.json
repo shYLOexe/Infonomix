@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:47:59.739041+00:00",
+  "updatedAt": "2026-12-25T16:23:20.400985+00:00",
   "source": "Yahoo Finance chart feed",
   "instruments": {
     "nifty": {
@@ -44,13 +44,13 @@
     },
     "dow": {
       "symbol": "^DJI",
-      "price": 50539.1,
+      "price": 50539.15,
       "previousClose": 50106.5,
-      "changePct": 0.8633610409827038,
+      "changePct": 0.8634608284354355,
       "currency": "USD",
       "exchange": "DJI",
       "marketState": null,
-      "asOf": 1798146000
+      "asOf": 1798138251
     },
     "ftse": {
       "symbol": "^FTSE",
