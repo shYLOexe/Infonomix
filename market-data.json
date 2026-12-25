@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:36:28.485287+00:00",
+  "updatedAt": "2026-12-25T01:53:38.623567+00:00",
   "source": "Yahoo Finance chart feed",
   "instruments": {
     "nifty": {
@@ -64,53 +64,53 @@
     },
     "nikkei": {
       "symbol": "^N225",
-      "price": 60615.39,
-      "previousClose": 60196.63,
-      "changePct": 0.6956535606727521,
+      "price": 60489.35,
+      "previousClose": 60615.39,
+      "changePct": -0.20793399168099205,
       "currency": "JPY",
       "exchange": "OSA",
       "marketState": null,
-      "asOf": 1798094703
+      "asOf": 1798162715
     },
     "usdinr": {
       "symbol": "USDINR=X",
       "price": 92.827,
-      "previousClose": 92.835,
-      "changePct": -0.00861743954327093,
+      "previousClose": 92.827,
+      "changePct": 0.0,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1798130050
+      "asOf": 1798157843
     },
     "eurinr": {
       "symbol": "EURINR=X",
-      "price": 99.4349,
-      "previousClose": 99.1147,
-      "changePct": 0.32306005062821136,
+      "price": 99.3968,
+      "previousClose": 99.4349,
+      "changePct": -0.038316526692338426,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1798131789
+      "asOf": 1798159388
     },
     "gbpinr": {
       "symbol": "GBPINR=X",
-      "price": 118.7931,
-      "previousClose": 118.3888,
-      "changePct": 0.3415018988282609,
+      "price": 118.6279,
+      "previousClose": 118.7931,
+      "changePct": -0.13906531608317207,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1798131789
+      "asOf": 1798159388
     },
     "jpyinr": {
       "symbol": "JPYINR=X",
-      "price": 0.5734,
-      "previousClose": 0.5738,
-      "changePct": -0.06971070059253327,
+      "price": 0.5731,
+      "previousClose": 0.5734,
+      "changePct": -0.052319497732815995,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1798131789
+      "asOf": 1798159388
     }
   }
 }
