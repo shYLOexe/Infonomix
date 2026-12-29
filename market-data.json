@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:52:26.420712+00:00",
+  "updatedAt": "2026-12-29T00:07:30.246062+00:00",
   "source": "Yahoo Finance chart feed",
   "instruments": {
     "nifty": {
@@ -24,33 +24,33 @@
     },
     "sp500": {
       "symbol": "^GSPC",
-      "price": 7389.55,
+      "price": 7418.97,
       "previousClose": 7430.93,
-      "changePct": -0.55686165796206,
+      "changePct": -0.1609488987246554,
       "currency": "USD",
       "exchange": "SNP",
       "marketState": null,
-      "asOf": 1798469544
+      "asOf": 1798493812
     },
     "nasdaq": {
       "symbol": "^IXIC",
-      "price": 24940.504,
+      "price": 25090.63,
       "previousClose": 25187.15,
-      "changePct": -0.979253309723413,
+      "changePct": -0.38321128035526225,
       "currency": "USD",
       "exchange": "NIM",
       "marketState": null,
-      "asOf": 1798469545
+      "asOf": 1798496159
     },
     "dow": {
       "symbol": "^DJI",
-      "price": 50383.47,
+      "price": 50481.92,
       "previousClose": 50539.15,
-      "changePct": -0.3080384216988222,
+      "changePct": -0.11323894446187402,
       "currency": "USD",
       "exchange": "DJI",
       "marketState": null,
-      "asOf": 1798469545
+      "asOf": 1798493815
     },
     "ftse": {
       "symbol": "^FTSE",
