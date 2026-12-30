@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:34:36.614069+00:00",
+  "updatedAt": "2026-12-30T22:58:16.720366+00:00",
   "source": "Yahoo Finance chart feed",
   "instruments": {
     "nifty": {
@@ -24,33 +24,33 @@
     },
     "sp500": {
       "symbol": "^GSPC",
-      "price": 7346.25,
+      "price": 7331.44,
       "previousClose": 7393.4,
-      "changePct": -0.6377309492249796,
+      "changePct": -0.8380447426082728,
       "currency": "USD",
       "exchange": "SNP",
       "marketState": null,
-      "asOf": 1798652075
+      "asOf": 1798666317
     },
     "nasdaq": {
       "symbol": "^IXIC",
-      "price": 24768.71,
+      "price": 24729.818,
       "previousClose": 24936.332,
-      "changePct": -0.6721999049419112,
+      "changePct": -0.8281651046352737,
       "currency": "USD",
       "exchange": "NIM",
       "marketState": null,
-      "asOf": 1798652073
+      "asOf": 1798668959
     },
     "dow": {
       "symbol": "^DJI",
-      "price": 50093.34,
+      "price": 49962.51,
       "previousClose": 50455.94,
-      "changePct": -0.7186468035280005,
+      "changePct": -0.9779423393955206,
       "currency": "USD",
       "exchange": "DJI",
       "marketState": null,
-      "asOf": 1798652076
+      "asOf": 1798666340
     },
     "ftse": {
       "symbol": "^FTSE",
@@ -80,37 +80,37 @@
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1798646662
+      "asOf": 1798665983
     },
     "eurinr": {
       "symbol": "EURINR=X",
-      "price": 99.3487,
+      "price": 99.2813,
       "previousClose": 99.4213,
-      "changePct": -0.07302258168019171,
+      "changePct": -0.14081489580200676,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1798648243
+      "asOf": 1798667744
     },
     "gbpinr": {
       "symbol": "GBPINR=X",
-      "price": 119.043,
+      "price": 118.9367,
       "previousClose": 119.0948,
-      "changePct": -0.04349476215586244,
+      "changePct": -0.13275138796992358,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1798648243
+      "asOf": 1798667744
     },
     "jpyinr": {
       "symbol": "JPYINR=X",
-      "price": 0.5767,
+      "price": 0.5766,
       "previousClose": 0.5748,
-      "changePct": 0.33054975643702383,
+      "changePct": 0.3131524008350772,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1798648243
+      "asOf": 1798667744
     }
   }
 }
