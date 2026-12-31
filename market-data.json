@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:58:16.720366+00:00",
+  "updatedAt": "2026-12-31T03:36:30.950480+00:00",
   "source": "Yahoo Finance chart feed",
   "instruments": {
     "nifty": {
@@ -74,43 +74,43 @@
     },
     "usdinr": {
       "symbol": "USDINR=X",
-      "price": 93.675,
-      "previousClose": 93.567,
-      "changePct": 0.11542531020552556,
+      "price": 93.825,
+      "previousClose": 93.675,
+      "changePct": 0.16012810248199166,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1798665983
+      "asOf": 1798688183
     },
     "eurinr": {
       "symbol": "EURINR=X",
-      "price": 99.2813,
-      "previousClose": 99.4213,
-      "changePct": -0.14081489580200676,
+      "price": 99.4357,
+      "previousClose": 99.2813,
+      "changePct": 0.1555177057512295,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1798667744
+      "asOf": 1798688183
     },
     "gbpinr": {
       "symbol": "GBPINR=X",
-      "price": 118.9367,
-      "previousClose": 119.0948,
-      "changePct": -0.13275138796992358,
+      "price": 119.1671,
+      "previousClose": 118.9367,
+      "changePct": 0.19371648952762524,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1798667744
+      "asOf": 1798688183
     },
     "jpyinr": {
       "symbol": "JPYINR=X",
-      "price": 0.5766,
-      "previousClose": 0.5748,
-      "changePct": 0.3131524008350772,
+      "price": 0.5779,
+      "previousClose": 0.5766,
+      "changePct": 0.22545959070412205,
       "currency": "INR",
       "exchange": "CCY",
       "marketState": null,
-      "asOf": 1798667744
+      "asOf": 1798688146
     }
   }
 }
